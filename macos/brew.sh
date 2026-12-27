@@ -48,6 +48,7 @@ brew install gmp
 
 # Install password manager.
 brew install --cask 1password
+brew install --cask 1password-cli
 
 # AI 
 brew install --cask claude
@@ -59,6 +60,7 @@ brew install autoconf
 brew install awscli
 brew install argocd
 brew install azure-cli
+brew install --cask google-cloud-sdk
 brew install docker-credential-helper
 brew install flux
 brew install warrensbox/tap/tfswitch

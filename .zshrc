@@ -4,6 +4,8 @@
 #alias python3="/opt/homebrew/Cellar/python@3.11/3.11.10/bin/python3.11"
 
 export PATH=/opt/homebrew/bin:$PATH
+# gcloud components (e.g. gke-gcloud-auth-plugin)
+export PATH=/opt/homebrew/share/google-cloud-sdk/bin:$PATH
 
 # Path to your oh-my-zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
